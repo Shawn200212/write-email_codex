@@ -1,8 +1,8 @@
 {
-  "checked_on": "2026-11-11",
+  "checked_on": "2026-11-28",
   "platform": "codex",
   "core": "write-email_codex-core",
-  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "behavior_scope": "Skill validator, package audit and isolated installation; the change since 1.1.0 is one routing boundary in the body (Unreadable gameplay design goes to unreadable-play-director); no native Claude model, live editor or engine certification",
   "source_sha256": {
     "write-email": "a4d02c07198cd66501f0cce65bf2611f1a8b4293ed8d00cddf9e20aae9cc153e"
   }
